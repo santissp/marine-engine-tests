@@ -1,0 +1,4 @@
+design,trials,completed_trials,completion_pct,mean_speed_m_s,speed_range_m_s
+C,4,4,100.0,1.242,0.046
+A,4,4,100.0,1.198,0.072
+B,4,3,75.0,1.333,0.036
